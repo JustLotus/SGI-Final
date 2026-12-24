@@ -1,0 +1,7 @@
+scope,mask,train_n0,train_n1,test_n0,test_n1,train_frames,test_frames,balanced_accuracy,recall0,recall1,f1
+kendi,A,0,75,1,20,0/11,1/1,NA,NA,NA,NA
+kendi,B,0,79,2,21,0/10,2/1,NA,NA,NA,NA
+kendi,GT,8,91,18,22,4/11,10/1,0.881313,0.944444,0.818182,0.878049
+ortak,A,0,70,1,20,0/10,1/1,NA,NA,NA,NA
+ortak,B,0,70,1,20,0/10,1/1,NA,NA,NA,NA
+ortak,GT,0,70,1,20,0/10,1/1,NA,NA,NA,NA

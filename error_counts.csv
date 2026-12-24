@@ -1,0 +1,13 @@
+method,split,sequence,extra,merged,missed,fragmented
+A,test,01,25,0,14,7
+A,test,02,31,0,37,7
+A,train,01,76,2,5,3
+A,train,02,58,28,194,9
+A,val,01,16,8,16,8
+A,val,02,18,0,43,0
+B,test,01,25,26,0,0
+B,test,02,48,0,32,0
+B,train,01,77,13,7,0
+B,train,02,74,59,166,0
+B,val,01,18,24,0,0
+B,val,02,25,0,41,0

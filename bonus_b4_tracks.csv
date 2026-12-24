@@ -1,0 +1,5 @@
+method,subset,markers,unmatched,n0,n1,tracks0,tracks1,recall0,recall1,balanced_accuracy,f1
+A,bütün eşleşenler,791,51,332,330,21,27,0.569277,0.690909,0.630093,0.650499
+A,ortak izler çıkarılmış,791,51,8,24,1,9,1,1,1,1
+B,bütün eşleşenler,791,58,341,362,23,30,0.592375,0.690608,0.641492,0.665779
+B,ortak izler çıkarılmış,791,58,11,38,1,10,0.818182,1,0.909091,0.974359

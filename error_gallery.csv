@@ -1,0 +1,11 @@
+method,kind,split,sequence,frame,object_id
+A,merged,val,01,26.0,11.0
+A,split,test,01,1.0,19.0
+A,extra,test,01,10.0,1.0
+A,missed,test,02,10.0,-1.0
+A,wrong,test,01,8.0,17.0
+B,merged,test,01,3.0,18.0
+B,split,gözlenmedi,NA,NA,NA
+B,extra,test,02,6.0,19.0
+B,missed,test,02,14.0,-1.0
+B,wrong,test,01,16.0,18.0

@@ -1,0 +1,2 @@
+n,n0,n1,both_correct,only_A,only_B,both_wrong,A_common_ba,A_common_f1,A_all_ba,A_all_f1,B_common_ba,B_common_f1,B_all_ba,B_all_f1
+21,1,20,15,0,0,6,0.85,0.823529,0.635096,0.662088,0.85,0.823529,0.650733,0.685069

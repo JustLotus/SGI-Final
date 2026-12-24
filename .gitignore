@@ -9,6 +9,7 @@ pilot/
 *.zip
 *.pth
 Rapor.pdf
+rapor.html
 __pycache__/
 .ipynb_checkpoints/
 .venv/

@@ -1,0 +1,13 @@
+input,n_features,split,n,balanced_accuracy,f1
+Tüm kare ortalaması,1,val,32,1,1
+Tüm kare ortalaması,1,test,34,1,1
+"Arka plan, 8 yoğunluk",6,val,32,1,1
+"Arka plan, 8 yoğunluk",6,test,34,0.882353,0.866667
+"Çekirdek ortalamaları, A",1,val,32,1,1
+"Çekirdek ortalamaları, A",1,test,34,1,1
+"Çekirdek ortalamaları, B",1,val,32,1,1
+"Çekirdek ortalamaları, B",1,test,34,1,1
+A-D13,71,val,32,1,1
+A-D13,71,test,34,1,1
+B-D13,71,val,32,1,1
+B-D13,71,test,34,1,1

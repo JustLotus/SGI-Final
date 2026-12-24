@@ -67,11 +67,11 @@ def glcm(img, mask, lo, hi, levels=32, d=1):
     return np.where(n > 0, np.nansum(m, 0)/np.maximum(n, 1), np.nan)
 
 
-def cell_features(lab, img, lo, hi, normalized=True):
+def cell_features(lab, img, lo, hi, normalized=True, only_ok=True):
     """Kullanılabilir her çekirdek için bir satır. bbox yalnızca kayıt içindir."""
     status, rows = sg.usable(lab), []
     for r in regionprops(lab):
-        if status[r.label] != 'ok': continue
+        if only_ok and status[r.label] != 'ok': continue
         crop, mask = img[r.slice], r.image
         v = crop[mask]
         row = dict(object_id=r.label, bbox=' '.join(map(str, r.bbox)))
@@ -80,6 +80,7 @@ def cell_features(lab, img, lo, hi, normalized=True):
             m, M = float(v.min()), float(v.max())
             row |= dict(nucleus_min=m, nucleus_max=M, constant=int(m == M))
             row |= dict(zip(NTEXTURE, NAN8 if m == M else glcm(crop, mask, m, M)))
+        if not only_ok: row['status'] = status[r.label]
         rows.append(row)
     return rows
 
