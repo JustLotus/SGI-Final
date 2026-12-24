@@ -1,0 +1,14 @@
+# Ham görüntü, maske ve bunları içeren görseller depoya girmez
+data/
+ozel/
+binary/
+final/
+pilot/
+*.tif
+*.tiff
+*.zip
+*.pth
+Rapor.pdf
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,193 @@
+{
+  "student_last5": "29037",
+  "seed": 31063,
+  "classes": {
+    "01": 0,
+    "02": 1
+  },
+  "blocks": {
+    "test": [
+      0,
+      16
+    ],
+    "val": [
+      22,
+      37
+    ],
+    "train": [
+      43,
+      91
+    ]
+  },
+  "buffer": [
+    [
+      17,
+      21
+    ],
+    [
+      38,
+      42
+    ]
+  ],
+  "intensity_range": {
+    "lo": 0,
+    "hi": 255,
+    "source": "train, iki sekans ortak",
+    "outside": "clip"
+  },
+  "method_A_midterm": {
+    "id": "E10",
+    "baseline": {
+      "intensity": "raw",
+      "filter": "none",
+      "segment": "otsu",
+      "morph": "",
+      "kernel": 3,
+      "area": 0,
+      "split": 0,
+      "threshold": 35,
+      "adaptive_block": 101,
+      "adaptive_c": -3
+    },
+    "final": {
+      "intensity": "raw",
+      "filter": "g5",
+      "segment": "adaptive",
+      "morph": "",
+      "kernel": 3,
+      "area": 100,
+      "split": 0,
+      "threshold": 35,
+      "adaptive_block": 101,
+      "adaptive_c": -3
+    }
+  },
+  "method_B": {
+    "notebook": "UNet_Starter_v2.ipynb",
+    "PILOT": false,
+    "patch": 256,
+    "stride": 256,
+    "batch": 8,
+    "max_epochs": 30,
+    "patience": 5,
+    "lr": 0.001,
+    "loss": "BCEWithLogits+Dice",
+    "threshold": 0.5
+  },
+  "first_order": {
+    "std_ddof": 0,
+    "skew": "bias=False",
+    "kurtosis": "fisher=True, bias=False",
+    "entropy_bins": 256,
+    "entropy_unit": "bit"
+  },
+  "shape": {
+    "connectivity": 8,
+    "perimeter": "skimage regionprops.perimeter",
+    "axis_ratio": "axis_major_length/axis_minor_length",
+    "zero_denominator": "NA"
+  },
+  "glcm_pilot": {
+    "levels": [
+      16,
+      32
+    ],
+    "distances": [
+      1,
+      2
+    ]
+  },
+  "glcm_main": {
+    "levels": 32,
+    "distance": 1,
+    "angles": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "symmetric": true,
+    "normalized": true,
+    "average": "geçerli yönler, eşit ağırlık",
+    "constant_correlation": "NA"
+  },
+  "selection": {
+    "fisher_eps": 1e-12,
+    "class_std_ddof": 1,
+    "spearman_threshold": 0.9,
+    "scale_ddof": 0,
+    "impute": "train genel medyanı"
+  },
+  "tie_class": 0,
+  "match_iou": 0.5,
+  "postprocess": {
+    "close": 7,
+    "open": 0,
+    "area": 100,
+    "split": 0,
+    "fill_holes": true,
+    "connectivity": 8,
+    "order": "kapama, delik doldurma, açma, alan, watershed",
+    "element": "elips, yarıçap px",
+    "shared_by": "A ve B",
+    "selected_on": "val"
+  },
+  "object_rule": {
+    "border": "sayılır, özniteliklere girmez",
+    "min_solidity": 0.8
+  },
+  "D12": {
+    "A": "D10",
+    "B": "D10"
+  },
+  "selected_features": {
+    "A_cell": [
+      "tex_homogeneity",
+      "int_skewness",
+      "tex_correlation",
+      "shape_circularity",
+      "int_min",
+      "int_kurtosis",
+      "shape_minor_axis",
+      "shape_axis_ratio",
+      "shape_major_axis",
+      "shape_perimeter"
+    ],
+    "B_cell": [
+      "tex_homogeneity",
+      "int_skewness",
+      "tex_correlation",
+      "int_kurtosis",
+      "int_min",
+      "shape_axis_ratio",
+      "shape_minor_axis",
+      "shape_solidity",
+      "shape_circularity",
+      "shape_perimeter"
+    ],
+    "A_frame": [
+      "tex_homogeneity__mean",
+      "int_entropy__std",
+      "int_skewness__median",
+      "shape_perimeter__std",
+      "shape_circularity__mean",
+      "shape_eccentricity__std",
+      "shape_circularity__median",
+      "int_min__std",
+      "int_kurtosis__median",
+      "shape_minor_axis__median"
+    ],
+    "B_frame": [
+      "tex_homogeneity__mean",
+      "int_median__std",
+      "int_skewness__mean",
+      "int_skewness__median",
+      "tex_correlation__mean",
+      "tex_asm__std",
+      "int_kurtosis__median",
+      "shape_eccentricity__std",
+      "int_min__std",
+      "int_skewness__std"
+    ]
+  }
+}
